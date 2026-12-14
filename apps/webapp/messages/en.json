@@ -162,7 +162,13 @@
     "tokenize": "Tokenize",
     "lending": "Lending",
     "map": "Map",
-    "connect": "Connect"
+    "connect": "Connect",
+    "pilot": "Pilot",
+    "pilotInvestor": "Investor dashboard",
+    "pilotOnboarding": "Onboarding request",
+    "pilotAlly": "Ally dashboard",
+    "pilotReviewWhitelist": "Whitelist review",
+    "pilotReviewEvidence": "Evidence review"
   },
   "Treasury": {
     "title": "Treasury",

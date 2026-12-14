@@ -162,7 +162,13 @@
     "tokenize": "Tokenizar",
     "lending": "Préstamos",
     "map": "Mapa",
-    "connect": "Conectar"
+    "connect": "Conectar",
+    "pilot": "Piloto",
+    "pilotInvestor": "Panel del inversor",
+    "pilotOnboarding": "Solicitud de incorporación",
+    "pilotAlly": "Panel del aliado",
+    "pilotReviewWhitelist": "Revisión de la lista blanca",
+    "pilotReviewEvidence": "Revisión de evidencias"
   },
   "Treasury": {
     "title": "Tesorería",
